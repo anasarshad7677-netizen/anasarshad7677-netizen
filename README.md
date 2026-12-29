@@ -1,98 +1,88 @@
 <div align="center">
-  <h1>Hi there, I'm Anas Arshad 👋</h1>
-  <h3>Aspiring AI Engineer & Data Scientist | Building RAG Agents, Voice AI & Automation Workflows</h3>
+  <!-- Animated Wave Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:38bdf8&height=175&section=header&text=Anas%20Arshad&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI%20Engineer%20%26%20Data%20Scientist%20%7C%20RAG%20%E2%80%A2%20Voice%20AI%20%E2%80%A2%20Automation&descAlignY=58&descAlign=50" width="100%" alt="Anas Arshad animated banner" />
+
+  <!-- Animated Typing Subtitle -->
+  <a href="https://github.com/anasarshad7677-netizen">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&lines=Auditing+websites+with+SiteScope+AI;Building+bilingual+Gemini+Live+voice+agents;Shipping+FastAPI+%2B+Ollama+%2B+MongoDB+copilots;First-principles+ML+%26+n8n+workflow+automation" alt="Typing SVG" />
+  </a>
 
   <p>
     <a href="https://www.linkedin.com/in/anas-arshad-53a415360/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://github.com/anasarshad7677-netizen">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
     <a href="mailto:anasarshad7677@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=anasarshad7677-netizen&color=blue&style=flat-square&label=Profile+Views" alt="Profile Views" />
-  </p>
+  <img src="https://komarev.com/ghpvc/?username=anasarshad7677-netizen&color=0284c7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
 
 ---
 
-### 🚀 About Me
-- 🎓 7th-semester **BS Computer Science** student focused on **first-principles Machine Learning**, **AI Agents**, and **end-to-end automation**.
-- 🤖 I enjoy building practical, portfolio-grade systems—from **real-time bilingual voice agents** and **RAG pipelines** to **automated website quality auditors** and **admin assistants**.
-- 🛠️ Strong hands-on focus on **Python**, **FastAPI**, **Streamlit**, **vector databases (ChromaDB)**, **local & cloud LLMs (Ollama & Gemini API)**, and **n8n** workflow automation.
-- 💼 Experience working onsite at **TenBitFlow** and remotely with **Morphelab** and **CodeAlpha**.
-- 📫 Reach me at: **[anasarshad7677@gmail.com](mailto:anasarshad7677@gmail.com)** | **[LinkedIn](https://www.linkedin.com/in/anas-arshad-53a415360/)**
+### ⚡ Builder Snapshot
+- 🎓 **BSCS (7th Semester)** — focused on first-principles ML, agentic workflows, and shipping tools that actually run.
+- 🏢 **Experience:** Onsite at **TenBitFlow**; remote work with **Morphelab** and **CodeAlpha**.
+- 🧪 **Signature obsession:** Hybrid local/cloud AI (`Ollama` + `Gemini API`), grounded retrieval, and testable backends (`pytest`).
 
 ---
 
-### 💼 Experience
-- **TenBitFlow** *(Onsite)* — Built production-oriented AI agents including a RAG client assistant (FastAPI, Streamlit, ChromaDB, Ollama, Gemini API fallback) and a Super Admin AI assistant connected to MongoDB.
-- **Morphelab** *(Remote)* — Collaborated on software/AI development tasks in a remote engineering environment.
-- **CodeAlpha** *(Remote)* — Completed hands-on remote technical projects strengthening core Python, data, and ML foundations.
-
----
-
-### 🛠️ Tech Stack & Tools
-
-**Languages & Data Science**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-**AI, LLMs, Backend & Automation**  
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge&logo=databricks&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-
-**Testing & Developer Tools**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-
----
-
-### 🔥 Featured Projects
-
-#### 1. ⭐ [SiteScope AI](https://github.com/anasarshad7677-netizen/SiteScope-AI)
-> Automated AI-powered website quality auditor and crawler built for comprehensive technical & content checks.
-- **Key Features:** URL crawling & page extraction, broken link & image size auditing, SEO/content checks, performance threshold monitoring, grammar auditing via LanguageTool, PDF requirement extraction/comparison (`pypdf`), and HTML reporting.
-- **Stack:** `Python` `Streamlit` `Pytest` `pypdf` `LanguageTool`
-
-#### 2. [TenBit Client Calling Agent](https://github.com/anasarshad7677-netizen/tenbit_client_calling_agent)
-> Real-time bilingual voice calling agent for shop repair inquiries and bookings.
-- **Key Features:** Supports **English and Roman Urdu**, repair status lookups, cost estimates, appointment booking flows, greeting/goodbye handling, and unit-tested database logic.
-- **Stack:** `Python` `Gemini Live API` `google-genai` `Pytest`
-
-#### 3. [TenBitFlow Super Admin Agent](https://github.com/anasarshad7677-netizen/Tenbitflow_Superadmin_Agent)
-> AI administrative assistant designed for internal operations and management queries.
-- **Key Features:** FastAPI backend with `X-API-Key` authentication, interactive Streamlit chat UI, local LLM integration with Ollama, and live MongoDB queries for HR, payroll, attendance, leave, and project tracking.
-- **Stack:** `FastAPI` `Streamlit` `Ollama` `MongoDB`
-
-#### 4. [TenBitFlow Client AI Agent](https://github.com/anasarshad7677-netizen/tenbitflow_ai_agent)
-> Retrieval-Augmented Generation (RAG) client assistant with knowledge-base management.
-- **Key Features:** Semantic search using ChromaDB & SentenceTransformers, intent routing across product modules, local Ollama inference with Gemini API external fallback, PDF upload/deletion management, and FastAPI website integration.
-- **Stack:** `Python` `RAG` `ChromaDB` `SentenceTransformers` `FastAPI` `Streamlit` `Ollama` `Gemini API`
-
----
-
-### 📊 GitHub Stats
+### 🧩 Creative Stack Wall
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anasarshad7677-netizen&show_icons=true&theme=tokyonight&hide_border=true" alt="Anas's GitHub Stats" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,fastapi,mongodb,sqlite,git,github,vscode,powershell,linux&perline=9" alt="Core stack icons" />
+  </a>
+</div>
+
+<br/>
+
+| Layer | Tools & Frameworks |
+| :--- | :--- |
+| **Data & ML** | `Python` `SQL` `NumPy` `Pandas` `Matplotlib` `Scikit-Learn` |
+| **Agents & LLMs** | `Gemini Live API` `Gemini API` `Ollama` `ChromaDB` `SentenceTransformers` |
+| **Apps & APIs** | `FastAPI` `Streamlit` `REST APIs` `X-API-Key Auth` |
+| **Automation & QA** | `n8n` `Pytest` `pypdf` `LanguageTool` |
+
+---
+
+### 🌟 Flagship Spotlight: [SiteScope AI](https://github.com/anasarshad7677-netizen/SiteScope-AI)
+
+> **Why it's pinned #1:** Combines web crawling, asset/performance auditing, grammar checks, and PDF spec comparison into one automated workflow.
+
+<details>
+<summary><b>Click to inspect SiteScope AI highlights & verification</b></summary>
+
+- Crawls target URLs and audits broken links, image weights, and content/SEO signals.
+- Extracts requirements from PDFs (`pypdf`) and compares them against live site output.
+- Pairs automated checks with `pytest` coverage and reporting.
+
+</details>
+
+### 🚀 More Featured Builds
+
+| Project | What It Solves | Stack |
+| :--- | :--- | :--- |
+| **[TenBit Client Calling Agent](https://github.com/anasarshad7677-netizen/tenbit_client_calling_agent)** | Bilingual (English & Roman Urdu) voice repair agent for lookups, estimates, and bookings. | `Python` `Gemini Live API` `Pytest` |
+| **[TenBitFlow Super Admin Agent](https://github.com/anasarshad7677-netizen/Tenbitflow_Superadmin_Agent)** | Internal ops assistant for HR, payroll, attendance, leave, and project queries. | `FastAPI` `Streamlit` `Ollama` `MongoDB` |
+| **[TenBitFlow Client AI Agent](https://github.com/anasarshad7677-netizen/tenbitflow_ai_agent)** | RAG client assistant with PDF upload/deletion controls and external LLM fallback. | `Python` `RAG` `ChromaDB` `Gemini API` |
+
+---
+
+### 📈 Activity & Contribution Telemetry
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anasarshad7677-netizen&bg_color=0f172a&color=38bdf8&line=0284c7&point=e2e8f0&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anasarshad7677-netizen&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anasarshad7677-netizen&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
@@ -100,18 +90,7 @@
   <img src="https://streak-stats.demolab.com/?user=anasarshad7677-netizen&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
----
-
-### 🤝 Connect With Me
-
 <div align="center">
-  <a href="https://www.linkedin.com/in/anas-arshad-53a415360/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/anasarshad7677-netizen">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:anasarshad7677@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  <!-- Animated Wave Footer -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:0284c7,100:0f172a&height=115&section=footer" width="100%" alt="Footer wave" />
 </div>
